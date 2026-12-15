@@ -8,7 +8,7 @@ Pour la version française, ouvrez le site et choisissez « Français ».
 
 | Lab | Topic | Stations |
 |---|---|---|
-| [Foundations Lab](labs/foundations-lab.html) | First principles: start here | 16 |
+| [Foundations Lab](labs/foundations-lab.html) | First principles: start here | 18 |
 | [Coincidence Lab](labs/coincidence-lab.html) | PET and SPECT | 37 |
 | [Attenuation Lab](labs/attenuation-lab.html) | CT | 18 |
 | [Resonance Lab](labs/resonance-lab.html) | MRI | 23 |
