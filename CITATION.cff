@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these labs in teaching or writing, please cite them as below."
+title: "Medical Physics Labs"
+abstract: "Interactive browser-based teaching labs in medical physics: first principles, PET and SPECT, CT, MRI, ultrasound, staff dose in interventional radiology, and radiotherapy. English and French."
+type: software
+authors:
+  - family-names: "Harb"
+    given-names: "Hussein"
+version: "1.1.0"
+date-released: "2026-12-15"
